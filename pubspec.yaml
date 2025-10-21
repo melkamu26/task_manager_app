@@ -1,0 +1,19 @@
+name: task_manager_cw03
+description: Simple task manager with CRUD, priority, persistence, theming
+publish_to: 'none'
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
